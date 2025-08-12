@@ -1,0 +1,31 @@
+/* De esta froma agrego un comentario */
+
+/*climinarmos el padding que pueda haber por defecto en la lista de elementos.*/
+#button {
+    padding: 0;
+}
+
+/*Como vamos a crear un menú horizontal, así que usaremos Display: inline para que se dispongan en línea.*/
+#button li {
+    display: inline;
+}
+
+/*Ahora vamos a aplicar colores, fuentes y tamaños del menú a nuestro gusto*/
+
+#button li a {
+    font-family: Arial;
+    font-size: 11px;
+    text-decoration: none;
+    float: left;
+    padding: 10px;
+    background-color: #2175bc;
+    color: #fff;
+}
+
+/*aplicamos un efecto :hover para cuando se mueva el cursor encima de un elemento de la lista (menú)*/
+
+#button li a:hover {
+    background-color: #2586d7;
+    margin-top: -2px;
+    padding-bottom:12px;
+}

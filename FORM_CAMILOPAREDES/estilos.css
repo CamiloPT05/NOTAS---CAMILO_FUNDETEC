@@ -1,0 +1,306 @@
+:root {
+  --color-principal: #00afaa;
+  --color-secundario: #f0f0f0;
+  --blanco: #00e1ff;
+  --gris: #991818;
+  --negro: #1388af;
+
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  color: var(--negro);
+  background: var(--gris);
+  line-height: 1.6;
+}
+
+header {
+  background: var(--color-principal);
+  color: var(--blanco);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: var(--blanco);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: var(--color-secundario);
+}
+
+.hero {
+  background: url('https://place-puppy.com/800x400') no-repeat center/cover;
+  color: var(--blanco);
+  text-align: center;
+  padding: 5rem 2rem;
+  animation: fadeIn 2s ease-out;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero button {
+  padding: 0.7rem 1.5rem;
+  background: var(--color-secundario);
+  border: none;
+  color: var(--blanco);
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.hero button:hover {
+  transform: scale(1.05);
+}
+
+section {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.grid article,
+blockquote {
+  background: var(--blanco);
+  padding: 1.5rem;
+  border-radius: 10px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.grid article:hover,
+blockquote:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.testimonios blockquote {
+  font-style: italic;
+  position: relative;
+}
+
+.testimonios cite {
+  display: block;
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+form {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: left;
+  background: var(--blanco);
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.3rem;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+form button {
+  background: var(--color-principal);
+  color: var(--blanco);
+  border: none;
+  padding: 0.7rem 1.2rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+form button:hover {
+  background: var(--color-secundario);
+}
+
+footer {
+  background: var(--negro);
+  color: var(--color-principal);
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+.carousel-item img {
+  max-height: 500px;
+  object-fit: cover;
+}
+
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --- Estilos responsive para móviles --- */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .hero h2 {
+    font-size: 2rem;
+  }
+
+  .hero {
+    padding: 3rem 1rem;
+  }
+
+  section {
+    padding: 2rem 1rem;
+  }
+
+  form {
+    padding: 1.5rem;
+  }
+
+  .carousel-caption h2 {
+    font-size: 1.25rem;
+  }
+
+  .carousel-caption p {
+    font-size: 1rem;
+  }
+
+  form button {
+    width: 100%;
+  }
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: var(--blanco);
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  nav.menu {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+    width: 100%;
+  }
+
+  nav.menu.active {
+    max-height: 500px;
+    /* o más si tienes muchas opciones */
+  }
+
+  nav.menu ul {
+    flex-direction: column;
+    width: 100%;
+    gap: 0;
+  }
+
+  nav.menu li {
+    width: 100%;
+    border-top: 1px solid var(--color-secundario);
+  }
+
+  nav.menu a {
+    display: block;
+    padding: 0.8rem;
+    width: 100%;
+  }
+
+
+
+  nav.menu ul {
+    flex-direction: column;
+    width: 100%;
+    gap: 0;
+  }
+
+  nav.menu li {
+    width: 100%;
+    border-top: 1px solid var(--color-secundario);
+  }
+
+  nav.menu a {
+    display: block;
+    padding: 0.8rem;
+    width: 100%;
+  }
+}

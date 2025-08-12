@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Operaciones Matemáticas</title>
+    <link rel="stylesheet" href="css/estilos.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="titulo">Calculadora Prueba</h1>
+
+      <div class="calculadora">
+        <div class="pantalla">
+          <input type="number" id="num1" placeholder="Número 1" />
+          <input type="number" id="num2" placeholder="Número 2" />
+          <p id="resultado">Resultado: -</p>
+        </div>
+
+        <div class="botones">
+          <button onclick="operar('+')">➕ Suma</button>
+          <button onclick="operar('-')">➖ Resta</button>
+          <button onclick="operar('*')">✖ Multiplicación</button>
+          <button onclick="operar('/')">➗ División</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/operacione.js"></script>
+  </body>
+</html>

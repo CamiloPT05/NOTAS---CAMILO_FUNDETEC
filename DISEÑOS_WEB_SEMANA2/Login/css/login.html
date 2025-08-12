@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login/Register UI</title>
+    <link rel="stylesheet" href="estilos.css" />
+</head>
+
+<body>
+    <div class="contenedor">
+        <div class="form-toggle">
+            <button id="loginToggle" class="activo">Inicio de sesión</button>
+            <button id="registerToggle">Registro</button>
+        </div>
+
+        <form id="loginForm" class="form">
+            <input type="email" placeholder="you@example.com" required />
+            <input type="password" placeholder="Contraseña" required />
+            <button class="main-btn">Iniciar sesión</button>
+            <p class="o">O regístrate con</p>
+            <div class="social-buttons">
+                <button class="google">Inicia sesión con Google</button>
+                <button class="facebook">Inscríbete con Facebook</button>
+                <button class="twitter">Inicia sesión con Twitter</button>
+            </div>
+        </form>
+
+        <form id="registerForm" class="form hidden">
+            <input type="text" placeholder="John Doe" required />
+            <input type="email" placeholder="you@example.com" required />
+            <input type="password" placeholder="Crear una contraseña" required />
+            <input type="password" placeholder="Repetir contraseña" required />
+            <button class="main-btn">Registro</button>
+            <p class="o">O regístrate con</p>
+            <div class="social-buttons">
+                <button class="google">Regístrate con Google</button>
+                <button class="facebook">Regístrate con Facebook</button>
+                <button class="twitter">Regístrate con Twitter</button>
+            </div>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

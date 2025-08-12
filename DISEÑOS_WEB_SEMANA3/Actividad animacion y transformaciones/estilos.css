@@ -1,0 +1,119 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #f0f2f5;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+
+}
+
+.social-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 120px;
+    height: 120px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-decoration: none;
+    color: #fff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.social-box i {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.social-box span {
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.social-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+
+.facebook {
+    background: #1877f2;
+}
+
+.facebook:hover {
+    background: #1659c7;
+}
+
+
+.x {
+    background: #000000;
+}
+
+.x:hover {
+    background: #333333;
+}
+
+
+.youtube {
+    background: #ff0000;
+}
+
+.youtube:hover {
+    background: #cc0000;
+}
+
+.instagram {
+    background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+}
+
+.instagram:hover {
+    background: linear-gradient(45deg, #d9832c, #c95a34, #b8203a, #a71d55, #9a1571);
+}
+
+.tiktok {
+    background: #000000;
+}
+
+.tiktok:hover {
+    background: #333333;
+}
+
+.linkedin {
+    background: #0077b5;
+}
+
+.whatsapp {
+    background: #25d366;
+}
+
+.whatsapp:hover {
+    background: #1ebe57;
+}
+
+@media (max-width: 600px) {
+    .social-box {
+        width: 100px;
+        height: 100px;
+    }
+
+    .social-box i {
+        font-size: 2rem;
+    }
+
+    .social-box span {
+        font-size: 0.9rem;
+    }
+}
